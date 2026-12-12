@@ -57,6 +57,7 @@ jobs:
         make -j3 impDriverCPUCustom CPU_VECTORIZATION_DEFINE=-DAVX_256_VECTORIZATION
 
     - name: Run on the simulated H100 and compare with the CPU
+      shell: bash
       run: |
         mkdir -p "$RUNNER_TEMP/out"
         cd BeliefProp
